@@ -14,7 +14,7 @@ New York City's 311 service serves as the primary channel for citizens to report
 - **Geographic Hotspots:** Which boroughs display disproportionate service needs?
 
 ## Key Analytical Insights
-![Customer Experience Dashboard](Volume of 311 Service Requests by Borough.png)
+![Customer Experience Dashboard](Volume%20of%20311%20Service%20Requests%20by%20Borough.png)
 
 
 - **Workload Dominance:** The NYPD handles **82.4%** of all service tickets, driven primarily by Illegal Parking (**26.8%**) and Residential Noise (**21.6%**).
@@ -23,8 +23,7 @@ New York City's 311 service serves as the primary channel for citizens to report
 - **Geographic Density:** **Queens (32.8%)** and **Brooklyn (27.0%)** account for nearly **60%** of all citywide public service demand.
 
   
-![Top 10 NYC 311 Complaint Types](Top 10 NYC 311 Complaint Types.png)
-
+![Top 10 NYC 311 Complaint Types](<Top 10 NYC 311 Complaint Types.png>)
 ## Technology Stack & Libraries
 
 - **Language:** Python 3
