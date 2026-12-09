@@ -14,7 +14,8 @@ New York City's 311 service serves as the primary channel for citizens to report
 - **Geographic Hotspots:** Which boroughs display disproportionate service needs?
 
 ## Key Analytical Insights
-![Volume of 311 Service Requests by Borough](Volume of 311 Service Requests by Borough.png)
+![Customer Experience Dashboard](Volume of 311 Service Requests by Borough.png)
+
 
 - **Workload Dominance:** The NYPD handles **82.4%** of all service tickets, driven primarily by Illegal Parking (**26.8%**) and Residential Noise (**21.6%**).
 - **Midnight Surge:** Ticket intake peaks sharply at **Midnight (Hour 0)**, highlighting a heavy nighttime operational load that overlaps closely with noise complaints.
