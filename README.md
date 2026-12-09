@@ -14,12 +14,15 @@ New York City's 311 service serves as the primary channel for citizens to report
 - **Geographic Hotspots:** Which boroughs display disproportionate service needs?
 
 ## Key Analytical Insights
-![Customer Experience Dashboard](deep.png)
+![Volume of 311 Service Requests by Borough](Volume of 311 Service Requests by Borough.png)
 
 - **Workload Dominance:** The NYPD handles **82.4%** of all service tickets, driven primarily by Illegal Parking (**26.8%**) and Residential Noise (**21.6%**).
 - **Midnight Surge:** Ticket intake peaks sharply at **Midnight (Hour 0)**, highlighting a heavy nighttime operational load that overlaps closely with noise complaints.
 - **High-Volume Prioritization Efficiency:** A negative correlation (**-0.305**) exists between complaint category volume and median resolution time. High-frequency complaints are resolved faster (median **~34 minutes**) through specialized workflows, while rarer categories experience administrative lag.
 - **Geographic Density:** **Queens (32.8%)** and **Brooklyn (27.0%)** account for nearly **60%** of all citywide public service demand.
+
+  
+![Top 10 NYC 311 Complaint Types](Top 10 NYC 311 Complaint Types.png)
 
 ## Technology Stack & Libraries
 
